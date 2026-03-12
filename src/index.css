@@ -1,0 +1,420 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap");
+
+@theme {
+  --color-neutral-0: #ffffff;
+  --color-Neutral-300: hsl(252, 6%, 83%);
+  --color-Neutral-500: hsl(245, 15%, 58%);
+  --color-Neutral-700: hsl(245, 19%, 35%);
+  --color-Neutral-900: hsl(248, 70%, 10%);
+  --color-Orange-500: hsl(7, 88%, 67%);
+  --color-Orange-700: hsl(7, 71%, 60%);
+  /* - Gradient (text): hsl(7, 86%, 67%) to hsl(0, 0%, 100%); */
+  --font-Inconsolata: "Inconsolata", monospace;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+}
+
+:root {
+  background-color: hsl(247, 69%, 10%);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Text */
+
+.text-1 {
+  font-family: "Inconsolata", monospace;
+  font-size: 60px;
+  line-height: 110%;
+  letter-spacing: -1px;
+  font-weight: 800;
+}
+.text-2 {
+  font-family: "Inconsolata", monospace;
+  font-size: 40px;
+  line-height: 110%;
+  letter-spacing: -1px;
+  font-weight: 700;
+}
+.text-3 {
+  font-family: "Inconsolata", monospace;
+  font-size: 30px;
+  line-height: 110%;
+  letter-spacing: -1px;
+  font-weight: 700;
+}
+.text-3-number {
+  font-family: "Inconsolata", monospace;
+  font-size: 30px;
+  line-height: 110%;
+  letter-spacing: -1px;
+  font-weight: 500;
+}
+.text-4 {
+  font-family: "Inconsolata", monospace;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: -0.5px;
+  font-weight: 500;
+}
+.text-5-extra-bold {
+  font-family: "Inconsolata", monospace;
+  font-size: 20px;
+  line-height: 110%;
+  letter-spacing: -0.3px;
+  font-weight: 800;
+}
+.text-5-medium {
+  font-family: "Inconsolata", monospace;
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: 0px;
+  font-weight: 500;
+}
+.text-6 {
+  font-family: "Inconsolata", monospace;
+  font-size: 20px;
+  line-height: 110%;
+  letter-spacing: -0.5px;
+  font-weight: 500;
+}
+.text-7 {
+  font-family: "Inconsolata", monospace;
+  font-size: 12px;
+  line-height: 120%;
+  letter-spacing: -0.2px;
+  font-weight: 400;
+}
+
+/* Text */
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  place-items: center;
+  max-width: 100vw;
+  width: 100%;
+  min-height: 100vh;
+  font-family: "Inconsolata", monospace;
+  background-image: url(./images/background-desktop.png);
+  background-repeat: no-repeat;
+  background-size: 1440px 1100px;
+  background-position: center;
+  font-family: "Inconsolata", monospace;
+}
+
+main {
+  padding: 2rem 1rem;
+  max-width: 1440px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  position: relative;
+}
+
+.form-text-input {
+  padding: 0 16px;
+  min-height: 54px;
+  border-radius: 12px;
+  font-size: 18px;
+  line-height: 120%;
+  color: hsl(252, 6%, 83%);
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+}
+
+.form-text-input:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.form-text-input:focus {
+  outline: none;
+  outline: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 0 3px #0d082d;
+  box-shadow: 0 0 0 5px hsl(245, 15%, 58%);
+}
+
+input::placeholder {
+  color: hsl(252, 6%, 83%);
+}
+
+.form-button {
+  background-color: hsl(7, 88%, 67%);
+  color: hsl(248, 70%, 10%);
+  padding: 16px 24px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 100%;
+  cursor: pointer;
+}
+.form-button:hover {
+  box-shadow: 0px 4px 0px 0px hsl(7, 88%, 67%);
+  background-color: hsl(7, 71%, 60%);
+}
+.form-button:focus {
+  outline: none;
+  outline: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 0 3px #0d082d;
+  box-shadow: 0 0 0 5px hsl(245, 15%, 58%);
+}
+
+.upload-container {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 12px 16px;
+  min-height: 126px;
+  border-radius: 12px;
+  border: 1px dashed hsl(245, 15%, 58%);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.upload-avatar-container {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 12px 16px;
+  min-height: 126px;
+  border-radius: 12px;
+  border: 1px dashed hsl(245, 15%, 58%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.upload-container:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.upload-container:focus {
+  outline: none;
+  outline: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 0 3px #0d082d;
+  box-shadow: 0 0 0 5px hsl(245, 15%, 58%);
+}
+
+.upload-icon-container {
+  max-width: 50px;
+  min-height: 50px;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid hsl(245, 15%, 58%);
+  box-shadow: 0px 2px 4px -2px #040128;
+  background-color: rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.completed-text-color {
+  background-image: linear-gradient(
+    to right,
+    hsl(7, 86%, 67%),
+    hsl(0, 0%, 100%)
+  );
+  color: transparent;
+  background-clip: text;
+}
+
+.completed-ticket-container {
+  background-image: url(./images/pattern-ticket.svg);
+  max-width: 600px;
+  width: 100%;
+  min-height: 280px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.ticket-number-text {
+  position: absolute;
+  transform: rotate(90deg);
+  right: 5px;
+  top: 120px;
+}
+
+.congrats-text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-width: 814px;
+  width: 100%;
+  align-items: center;
+  z-index: 10;
+}
+
+.congrats-lower-text {
+  max-width: 514px;
+  width: 100%;
+}
+
+.your-journey-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 891px;
+  width: 100%;
+}
+
+.ticket-generated-image {
+  height: 80px;
+  width: 80px;
+  border-radius: 8px;
+}
+
+.main-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 460px;
+  width: 100%;
+  z-index: 10;
+}
+
+.avatar-uploaded-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  border: 1px solid hsl(245, 15%, 58%);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 2px 4px -2px #040128;
+}
+.upload-image {
+  width: 30px;
+  height: 30px;
+}
+
+.uploaded-avatar-buttons-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.remove-avatar {
+  padding: 4px 8px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  color: hsl(252, 6%, 83%);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.change-avatar {
+  padding: 4px 8px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  color: hsl(252, 6%, 83%);
+}
+
+.remove-avatar:hover,
+.change-avatar:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+@media (max-width: 750px) {
+  .text-1 {
+    font-size: 30px;
+  }
+  .text-2 {
+    font-size: 24px;
+  }
+  .text-3 {
+    font-size: 22px;
+  }
+  .text-3-number {
+    font-size: 22px;
+  }
+  .text-4 {
+    font-size: 20px;
+  }
+  /* .text-5-extra-bold {
+    font-family: "Inconsolata", monospace;
+    font-size: 20px;
+    line-height: 110%;
+    letter-spacing: -0.3px;
+    font-weight: 800;
+  }
+  .text-5-medium {
+    font-family: "Inconsolata", monospace;
+    font-size: 18px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    font-weight: 500;
+  } */
+  .text-6 {
+    font-size: 14px;
+    line-height: 120%;
+    letter-spacing: 0px;
+  }
+  /* .text-7 {
+    font-family: "Inconsolata", monospace;
+    font-size: 12px;
+    line-height: 120%;
+    letter-spacing: -0.2px;
+    font-weight: 400;
+  } */
+
+  main {
+    padding: 2rem 1rem;
+    min-height: 900px;
+  }
+  .completed-ticket-container {
+    background-size: contain;
+    background-repeat: no-repeat;
+    max-width: 343px;
+    min-height: 160px;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .ticket-generated-image {
+    height: 80px;
+    width: 80px;
+    display: none;
+  }
+  .congrats-text-container {
+    gap: 20px;
+    max-width: 343px;
+  }
+  .ticket-number-text {
+    right: 0px;
+    top: 65px;
+  }
+  .main-form-container {
+    gap: 24px;
+    max-width: 343px;
+  }
+  .your-journey-text {
+    max-width: 343px;
+  }
+}
